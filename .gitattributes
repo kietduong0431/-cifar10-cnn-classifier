@@ -1,0 +1,37 @@
+# GitHub Repository Configuration
+# Created: 2026-02-02
+
+# This file is used to configure git line endings and other settings
+# https://git-scm.com/docs/gitattributes
+
+# Set default behavior for text files
+* text=auto
+
+# Force text files to use LF line endings on Windows
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+
+# Binary files should not be modified
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.keras binary
+*.h5 binary
+*.hdf5 binary
+*.pt binary
+*.pth binary
+*.ckpt binary
+*.pb binary
+
+# Jupyter notebooks should preserve their structure
+*.ipynb text
